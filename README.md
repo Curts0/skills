@@ -1,0 +1,22 @@
+# Skills
+
+- [Work With Me](work-with-me/SKILL.md) captures communication, teaching, coding, and research preferences.
+- [Iteration Retrospective](iteration-retrospective/SKILL.md) identifies recurring project work worth scripting.
+
+## Validate the skills
+
+Install [uv](https://docs.astral.sh/uv/getting-started/installation/), then run from the repository root.
+
+```sh
+uv run tools/validate_skills.py
+```
+
+This checks each top-level skill folder with a `SKILL.md` using the [Agent Skills reference validator](https://agentskills.io/specification#validation). The script pins the validator to an upstream commit, and `uv` installs its dependencies in an isolated environment. The first run needs network access to fetch dependencies.
+
+To check one skill, pass its folder.
+
+```sh
+uv run tools/validate_skills.py iteration-retrospective
+```
+
+A failing check prints the validation errors and exits with status 1. The validator checks the skill format and naming rules. Testing how a skill behaves requires invoking it with a representative task.

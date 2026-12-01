@@ -1,0 +1,4 @@
+interface:
+  display_name: "Work With Me"
+  short_description: "Preferred interaction style for this user"
+  default_prompt: "Use $work-with-me to adapt your communication, teaching, coding, and research style."
