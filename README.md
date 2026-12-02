@@ -5,6 +5,7 @@
 - [Python Project Setup](python-project-setup/SKILL.md) sets up a new Python project with the user's preferred packages, tooling, and layout.
 - [Repo Summary](repo-summary/SKILL.md) summarizes an inherited repo of any kind, quick overview first, deep dive on request.
 - [Reframe](reframe/SKILL.md) resets thinking on a stuck problem and suggests 2-3 genuinely different solutions.
+- [Consolidate](consolidate/SKILL.md) consolidates many similar scripts into one parameterized file plus a YAML config, with output proven unchanged.
 
 ## Validate the skills
 
