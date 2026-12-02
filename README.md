@@ -3,6 +3,7 @@
 - [Work With Me](work-with-me/SKILL.md) captures communication, teaching, coding, and research preferences.
 - [Iteration Retrospective](iteration-retrospective/SKILL.md) identifies recurring project work worth scripting.
 - [Python Project Setup](python-project-setup/SKILL.md) sets up a new Python project with the user's preferred packages, tooling, and layout.
+- [Repo Summary](repo-summary/SKILL.md) summarizes an inherited repo of any kind, quick overview first, deep dive on request.
 
 ## Validate the skills
 
