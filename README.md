@@ -4,6 +4,7 @@
 - [Iteration Retrospective](iteration-retrospective/SKILL.md) identifies recurring project work worth scripting.
 - [Python Project Setup](python-project-setup/SKILL.md) sets up a new Python project with the user's preferred packages, tooling, and layout.
 - [Repo Summary](repo-summary/SKILL.md) summarizes an inherited repo of any kind, quick overview first, deep dive on request.
+- [Reframe](reframe/SKILL.md) resets thinking on a stuck problem and suggests 2-3 genuinely different solutions.
 
 ## Validate the skills
 
