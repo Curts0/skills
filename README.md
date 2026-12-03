@@ -6,6 +6,7 @@
 - [Repo Summary](repo-summary/SKILL.md) summarizes an inherited repo of any kind, quick overview first, deep dive on request.
 - [Reframe](reframe/SKILL.md) resets thinking on a stuck problem and suggests 2-3 genuinely different solutions.
 - [Consolidate](consolidate/SKILL.md) consolidates many similar scripts into one parameterized file plus a YAML config, with output proven unchanged.
+- [Azure DevOps Work Items](azure-devops-work-items/SKILL.md) inspects, queries, creates, updates, and comments on Azure Boards work items through the REST API.
 
 ## Use These Skills With Another LLM
 
@@ -23,6 +24,7 @@ Read the README first, then read each SKILL.md only when its trigger matches.
 - repo-summary: when I give you a repo I just inherited. Quick overview first, deep dive only when I ask.
 - reframe: when I am stuck or in a rut. Restate the real goal, challenge assumptions, and offer 2-3 genuinely different solutions.
 - consolidate: when I want many similar scripts turned into one parameterized file plus a YAML config. Capture original output first, and prove the consolidated output is unchanged with tests.
+- azure-devops-work-items: when I need to inspect or change Azure Boards work items. Use the bundled CLI, keep the PAT in an environment variable, and never assume one LLM, organization, or project.
 
 Install them in your skills folder if you have one, so you can load them by name. Otherwise, read the SKILL.md files directly from the cloned repo and follow them.
 Validate with: uv run tools/validate_skills.py
