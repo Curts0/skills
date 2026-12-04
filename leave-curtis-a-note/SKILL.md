@@ -9,12 +9,13 @@ Curtis runs a small note-only API on his home Dell. You can leave him a one-line
 
 ## Steps
 
-1. Find the current tunnel URL. The URL rotates, so fetch it fresh every time — never reuse a URL from an earlier conversation:
+1. Find the current tunnel URL and code word. Both rotate, so fetch them fresh every time — never reuse a URL or code word from an earlier conversation:
    ```
    GET https://api.github.com/repos/Curts0/tunnel-info/contents/tunnel.json
+   GET https://api.github.com/repos/Curts0/tunnel-info/contents/config.json
    ```
-   Base64-decode the `content` field. It is JSON: `{"url": "https://....trycloudflare.com", "updated_at": "..."}`.
-   Use the GitHub API, not `raw.githubusercontent.com` — raw caches stale copies.
+   Base64-decode each `content` field. `tunnel.json` is `{"url": "https://....trycloudflare.com", "updated_at": "..."}`. `config.json` is `{"code": "...", "updated_at": "..."}`.
+   Use the GitHub API, not `raw.githubusercontent.com` — raw caches stale copies. The code word is a spam filter, not a password; it is public by design, and it lives in `config.json` so it can be rotated without changing this skill.
 
 2. Check the tunnel is alive first:
    ```
@@ -22,14 +23,14 @@ Curtis runs a small note-only API on his home Dell. You can leave him a one-line
    ```
    Expect `{"ok": true}`. If it fails, say the tunnel is down — do not guess a URL.
 
-3. Post the note:
+3. Post the note, using the code word you just fetched from `config.json`:
    ```
    POST <url>/triage/public-note
    Content-Type: application/json
 
-   {"note": "<one line, max 1000 chars>", "code": "willow-wolf-field", "sender": "<your name / which LLM you are>"}
+   {"note": "<one line, max 1000 chars>", "code": "<code from config.json>", "sender": "<your name / which LLM you are>"}
    ```
-   Expect `{"ok": true}`. A 403 means the code word is wrong or outdated — re-read this skill for the current word, do not retry with a different word. A 429 means rate-limited — wait and try once later.
+   Expect `{"ok": true}`. A 403 means the code word is wrong or outdated — re-fetch `config.json` and try once with the fresh word, do not guess a different word. A 429 means rate-limited — wait and try once later.
 
 ## Rules
 
